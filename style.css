@@ -1,0 +1,174 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+      background: url("bg.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    color: white;
+}
+
+.weatherForm{
+    margin-top: 50px;
+    display: flex;
+    gap: 10px;
+}
+
+.cityInput{
+    padding: 10px;
+    font-size: 1.5rem;
+    border: none;
+    border-radius: 10px;
+
+    background-color: hsl(220, 25%, 20%);
+    color: white;
+}
+
+button{
+    background-color: hsl(200, 80%, 50%);
+    color: white;
+
+    border: none;
+    border-radius: 10px;
+
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: hsl(200, 80%, 60%);
+}
+
+.card{
+    background-color: hsl(220, 25%, 20%);
+
+    color: white;
+
+    padding: 40px;
+    margin-top: 30px;
+ border: 2px solid white;
+
+    border-radius: 20px;
+
+    display: none;
+    flex-direction: column;
+    align-items: center;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.cityDisplay,
+.tempDisplay{
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: white;
+    margin: 10px 0;
+}
+
+.weatherEmoji{
+    font-size: 6rem;
+}
+
+.descDisplay,
+.humidityDisplay{
+    font-size: 1.3rem;
+    color: hsl(220, 15%, 80%);
+}
+.savedCities{
+    margin-top: 20px;
+
+    display: flex;
+    gap: 10px;
+
+    flex-wrap: wrap;
+}
+
+.saved-city-card{
+
+    background-color: hsl(220, 25%, 20%);
+
+    color: white;
+
+    padding: 15px 20px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    border: 1px solid white;
+
+    transition: 0.3s;
+}
+
+.saved-city-card:hover{
+    transform: translateY(-3px);
+}
+p{
+    margin: 5px 0;
+
+}
+.sunny{
+    background-color: rgb(245, 173, 7);
+}
+.cloudy{
+    background-color: rgb(39, 126, 213)
+}
+.searchContainer{
+    position: relative;
+}
+
+.dropdown{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    
+
+    width: 100%;
+    background: hsl(220, 25%, 20%);
+    color: rgb(141, 141, 141);
+    display: none;
+    border-radius: 10px;
+    margin-top: 5px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.location-option{
+    padding: 15px;
+    cursor: pointer;
+}
+
+.location-option:hover{
+    background-color: #f0f0f0;
+}
+.loader{
+    width: 50px;
+    height: 50px;
+
+    border: 5px solid white;
+    border-top: 5px solid transparent;
+
+    border-radius: 50%;
+
+    animation: spin 1s linear infinite;
+
+    display: none;
+
+    margin-top: 30px;
+}
+
+@keyframes spin{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
